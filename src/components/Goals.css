@@ -1,0 +1,230 @@
+/* Goals Main Panel */
+.goal-panel {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 16px;
+    margin-top: 25px;
+    border: 1px solid #334155;
+}
+
+.goal-panel h2 {
+    color: #f8fafc;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+/* Add Goal Form */
+.add-goal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.add-goal-form input,
+.add-goal-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    background: #0f172a;
+    color: #f8fafc;
+    outline: none;
+    font-size: 14px;
+}
+
+.add-goal-form textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+.add-goal-form input:focus,
+.add-goal-form textarea:focus {
+    border-color: #6366f1;
+}
+
+/* Buttons */
+.add-goal-form button {
+    padding: 12px;
+    background: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.add-goal-form button:hover {
+    background: #4f46e5;
+}
+
+/* Goal List */
+.goal-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 18px;
+}
+
+/* Goal Card */
+.goal-card {
+    background: #0f172a;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.goal-card:hover {
+    transform: translateY(-4px);
+    border-color: #6366f1;
+}
+
+.goal-card h3 {
+    color: #f8fafc;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.goal-card p {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+/* Goal Status */
+.goal-completed {
+    color: #4ade80 !important;
+    font-weight: 600;
+}
+
+.goal-active {
+    color: #fbbf24 !important;
+    font-weight: 600;
+}
+
+/* Progress Bar */
+.goal-progress {
+    width: 100%;
+    height: 9px;
+    background: #334155;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.goal-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #6366f1, #a78bfa);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+/* Range Slider */
+.goal-card input[type="range"] {
+    width: 100%;
+    accent-color: #6366f1;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+/* Goal Actions */
+.goal-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.goal-actions button {
+    flex: 1;
+    padding: 9px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+    color: white;
+    transition: 0.3s;
+}
+
+.goal-actions button:first-child {
+    background: #2563eb;
+}
+
+.goal-actions button:first-child:hover {
+    background: #1d4ed8;
+}
+
+.goal-actions button:last-child {
+    background: #dc2626;
+}
+
+.goal-actions button:last-child:hover {
+    background: #b91c1c;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .goal-panel {
+        padding: 16px;
+    }
+
+    .goal-list {
+        grid-template-columns: 1fr;
+    }
+}
+/* LIGHT THEME */
+
+body[data-theme="light"] .goal-panel {
+    background: #ffffff;
+    border-color: #e2e8f0;
+}
+
+body[data-theme="light"] .goal-panel h2 {
+    color: #0f172a;
+}
+
+/* Add Goal Form */
+
+body[data-theme="light"] .add-goal-form input,
+body[data-theme="light"] .add-goal-form textarea {
+    background: #ffffff;
+    color: #0f172a;
+    border-color: #cbd5e1;
+}
+
+body[data-theme="light"] .add-goal-form input::placeholder,
+body[data-theme="light"] .add-goal-form textarea::placeholder {
+    color: #94a3b8;
+}
+
+/* Goal Cards */
+
+body[data-theme="light"] .goal-card {
+    background: #f8fafc;
+    border-color: #e2e8f0;
+}
+
+body[data-theme="light"] .goal-card h3 {
+    color: #0f172a;
+}
+
+body[data-theme="light"] .goal-card p {
+    color: #64748b;
+}
+
+body[data-theme="light"] .goal-card:hover {
+    border-color: #6366f1;
+}
+
+/* Progress Bar */
+
+body[data-theme="light"] .goal-progress {
+    background: #e2e8f0;
+}
+/* LIGHT MODE FOCUS */
+body[data-theme="light"] .add-goal-form input:focus,
+body[data-theme="light"] .add-goal-form textarea:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.12);
+}

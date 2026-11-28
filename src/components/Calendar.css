@@ -1,0 +1,135 @@
+.calendar-panel {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 30px;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.calendar-header h2 {
+    color: #f8fafc;
+}
+
+.calendar-navigation {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.calendar-navigation h3 {
+    color: #a78bfa;
+    min-width: 150px;
+    text-align: center;
+}
+
+.calendar-navigation button {
+    padding: 9px 14px;
+    background-color: #7c3aed;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+}
+
+.calendar-weekday {
+    color: #a78bfa;
+    text-align: center;
+    font-weight: bold;
+    padding: 12px;
+}
+
+.calendar-day {
+    min-height: 65px;
+    background-color: #0f172a;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f8fafc;
+}
+
+.calendar-day.today {
+    background-color: #7c3aed;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .calendar-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .calendar-grid {
+        gap: 4px;
+    }
+
+    .calendar-day {
+        min-height: 45px;
+    }
+}
+.calendar-day {
+    cursor: pointer;
+}
+
+.calendar-day.selected {
+    background-color: #4338ca;
+    border: 2px solid #a78bfa;
+}
+
+.selected-date {
+    color: #a78bfa;
+    margin-top: 20px;
+    font-weight: bold;
+}
+/* LIGHT THEME */
+
+body[data-theme="light"] .calendar-panel {
+    background-color: #ffffff;
+    border-color: #e2e8f0;
+}
+
+body[data-theme="light"] .calendar-header h2 {
+    color: #0f172a;
+}
+
+body[data-theme="light"] .calendar-navigation h3 {
+    color: #7c3aed;
+}
+
+body[data-theme="light"] .calendar-weekday {
+    color: #7c3aed;
+}
+
+body[data-theme="light"] .calendar-day {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+
+body[data-theme="light"] .calendar-day.today {
+    background-color: #7c3aed;
+    color: #ffffff;
+}
+
+body[data-theme="light"] .calendar-day.selected {
+    background-color: #ddd6fe;
+    color: #5b21b6;
+    border-color: #7c3aed;
+}
+
+body[data-theme="light"] .selected-date {
+    color: #7c3aed;
+}

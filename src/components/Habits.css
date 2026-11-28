@@ -1,0 +1,86 @@
+.habits-panel {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 30px;
+}
+
+.habits-panel h2 {
+    color: #f8fafc;
+    margin-bottom: 20px;
+}
+
+.habit-progress {
+    margin-bottom: 25px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    color: #cbd5e1;
+    margin-bottom: 10px;
+}
+
+.progress-track {
+    height: 10px;
+    background-color: #0f172a;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #8b5cf6;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+.habit-progress p {
+    color: #a78bfa;
+    margin-top: 8px;
+}
+
+.habit-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.habit-item {
+    background-color: #0f172a;
+    padding: 15px;
+    border-radius: 8px;
+    color: #f8fafc;
+}
+/* LIGHT THEME */
+
+body[data-theme="light"] .habits-panel {
+    background-color: #ffffff;
+    border-color: #e2e8f0;
+}
+
+body[data-theme="light"] .habits-panel h2 {
+    color: #0f172a;
+}
+
+body[data-theme="light"] .progress-info {
+    color: #475569;
+}
+
+body[data-theme="light"] .progress-track {
+    background-color: #e2e8f0;
+}
+
+body[data-theme="light"] .habit-progress p {
+    color: #7c3aed;
+}
+
+body[data-theme="light"] .habit-item {
+    background-color: #f8fafc;
+    color: #0f172a;
+    border: 1px solid #e2e8f0;
+}
+body[data-theme="light"] .progress-fill {
+    background-color: #7c3aed;
+}
